@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;700&family=Open+Sans:wght@400;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+
+    <div class="wrapper">
+
+        <h2>Weather App</h2>
+
+        <div class="tab-container">
+            <button class="tab" data-userWeather>Your Weather</button>
+            <button class="tab" data-searchWeather>Search Weather</button>
+        </div>
+
+        <div class="weather-container">
+            <!-- Grant Permission -->
+            <div class="grant-location-container">
+                <img src="./circle (1).png" alt="" height="93" width="93">
+                <p>Grant Location Acceess</p>
+                <p class="">Allow Access to get weather Information</p>
+                <button class="grantBtn" data-grantAccess>Grant Access</button>
+            </div>
+            <!-- Search Weather -->
+            <form class="form-container" data-searchForm>
+                <input class="searchforcity" placeholder="Search for City..." name="text" data-searchInput>
+                <button class="btn" type="submit">
+                    <img src="./search.png" alt="" width="20" height="20" loading="lazy">
+                </button>
+            </form>
+
+            <!-- Loading Screen container -->
+            <div class="loader-container">
+                <img src="./loader.gif" alt="" width="150" height="150">
+
+            </div>
+            <!-- Weather Information -->
+            <div class="user-info-container">
+                <!-- city name and flag -->
+                <div class="name">
+                    <p data-cityName >Palam</p>
+                    <img data-countryIcon>
+                </div>
+                <!-- weather descrioption -->
+                <p class="weatherDesc" data-weatherDesc>Haze</p>
+                <!-- weather icon -->
+                <img data-weatherIcon>
+                <!-- temperature -->
+                <p class="temp" data-temp ></p>
+                <!-- parameter -->
+                <div class="parameter-container">
+                    <!-- card-1 -->
+                    <div class="parameter">
+                        <img src="./download.png" height="30" width="30">
+                        <p>Wind Speed</p>
+                        <p data-windSpeed></p>
+                    </div>
+                    <!-- card-2 -->
+                    <div class="parameter">
+                        <img src="./humidity.png" height="30" width="30">
+                        <p>Humidity</p>
+                        <p data-humidity></p>
+                    </div>
+                    <!-- card-3 -->
+                    <div class="parameter">
+                        <img src="./cloud.jpg" height="30" width="30">
+                        <p>Clouds</p>
+                        <p data-clouds></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Errro 404 Container -->
+             <div class="error404">
+                <img src="./404.png" alt="" height="200" width="300">
+                <p data-error></p>
+             </div>
+
+
+        </div>
+
+    </div>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

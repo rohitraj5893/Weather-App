@@ -1,0 +1,217 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', 'Roboto', 'Open Sans', sans-serif;
+
+
+}
+
+.wrapper {
+    width: 100vw;
+    height: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    background-image: linear-gradient(160deg, #11264e 0%, #3f72af 100%);
+    background-repeat: no-repeat;
+
+}
+
+h2 {
+    color: white;
+    text-transform: uppercase;
+    margin-top: 1rem;
+    letter-spacing: 2px;
+}
+
+.tab-container {
+    width: 51.3vw;
+    display: flex;
+    justify-content: space-between;
+}
+
+.tab-container .tab {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 0.3rem;
+}
+
+.weather-container {
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.grant-location-container {
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+
+}
+
+.grant-location-container p {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: white;
+}
+
+.grant-location-container .grantBtn {
+    all: unset;
+    /* appearance: none;
+    color: white;
+    border: none; */
+    color: white;
+    border-radius: 0.35rem;
+    cursor: pointer;
+    padding: 0.4rem;
+    font-weight: bold;
+    background-color: rgb(66, 235, 60);
+}
+
+.grant-location-container .grantBtn:hover {
+    transition: 200ms all;
+    background-color: rgba(73, 72, 72, 0.562);
+}
+
+.user-info-container {
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+    color: rgba(255, 255, 255, 0.829);
+}
+
+.user-info-container .name {
+    display: flex;
+    font-size: 1.5rem;
+    color: white;
+    font-weight: bold;
+}
+
+.user-info-container .weatherDesc {
+    font-size: 1.2rem;
+    color: white;
+    text-transform: capitalize;
+}
+
+.user-info-container .temp {
+    font-size: 2rem;
+    color: white;
+    font-weight: bold;
+
+}
+
+.user-info-container .parameter-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.user-info-container .parameter-container .parameter {
+    width: 8rem;
+    height: 7rem;
+    border-radius: 0.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 1.5rem;
+    color: white;
+    background-color: rgba(242, 244, 247, 0.226);
+    padding: 0.35rem;
+
+}
+
+.user-info-container .parameter-container .parameter p {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.904);
+}
+
+.user-info-container .parameter-container .parameter img {
+    background-color: transparent;
+}
+
+.form-container {
+    width: 100%;
+    display: none;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.form-container .searchforcity {
+    appearance: none;
+    width: 100%;
+    border-radius: 0.8rem;
+    border: 1px solid;
+    background-color: rgba(204, 209, 209, 0.295);
+    padding: 0.5rem;
+    cursor:text;
+    color: white;
+    font-size: 1.15rem;
+}
+.form-container .searchforcity:focus{
+    background-color: rgba(204, 209, 209, 0.295);
+    outline: none;
+}
+.form-container .searchforcity::placeholder{
+    color: aliceblue;
+}
+
+.form-container button {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    border: none;
+    background-color: rgba(109, 112, 161, 0.753);
+    cursor: pointer;
+}
+
+.loader-container {
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.error404{
+    display: none;
+    flex-direction: column;
+    margin-top: 2rem;
+    margin: 0 auto;
+}
+.error404 p{
+    color: white;
+    text-transform: capitalize;
+    text-align: center;
+    font-size: 1.12rem;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+.tab.current-tab {
+    background-color: rgba(219, 226, 239, 0.831);
+    border-radius: 4px;
+    color: rgb(102, 101, 101);
+}
+
+.active {
+    display: flex;
+}
